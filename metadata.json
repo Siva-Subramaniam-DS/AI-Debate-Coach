@@ -1,0 +1,6 @@
+{
+  "name": "AI Debate Coach",
+  "description": "An AI-powered debate coach that generates structured pro/con arguments, analyzes logical weaknesses, suggests talking points, and acts as an interactive debate sparring partner.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
